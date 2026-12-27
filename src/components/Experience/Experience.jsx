@@ -14,15 +14,15 @@ const Experience = () => {
         <div className="company-header">
 
           <div>
-            <h3>Senior Software Engineer</h3>
+            <h3>Engineer – Product & Platform Engineering</h3>
 
             <h4>Altimetrik</h4>
 
-            <p>Feb 2021 — Jan 2026</p>
+            <p>Oct 2021 — Jan 2026</p>
           </div>
 
           <span className="experience-badge">
-            4.3 Years
+            4 years, 3 months
           </span>
 
         </div>
@@ -45,7 +45,6 @@ const Experience = () => {
             <div className="client-top">
               <h4>Samsung Electronics</h4>
 
-              <span>2022 - 2024</span>
             </div>
 
             <p className="project-name">
@@ -56,7 +55,7 @@ const Experience = () => {
               <span>React</span>
               <span>Redux</span>
               <span>JavaScript</span>
-              <span>Node.js</span>
+              <span>REST APIs</span>
               <span>Jenkins</span>
             </div>
 
@@ -88,7 +87,6 @@ const Experience = () => {
 
               <h4>PayPal</h4>
 
-              <span>2021 - 2022</span>
 
             </div>
 
@@ -136,6 +134,20 @@ const Experience = () => {
 
         </div>
 
+        <div className="recognition-block">
+          <h5 className="client-title">Recognition</h5>
+          <div className="client-grid">
+            <div className="client-card recognition-card">
+              <h4>Pat on the Back</h4>
+              <p>Samsung Electronics</p>
+            </div>
+            <div className="client-card recognition-card">
+              <h4>GEM Award</h4>
+              <p>PayPal</p>
+            </div>
+          </div>
+        </div>
+
       </div>
 
       <div className="company-card previous-company">
@@ -144,11 +156,11 @@ const Experience = () => {
 
           <div>
 
-            <h3>Developer</h3>
+            <h3>Developer Trainee</h3>
 
             <h4>Kyriatec IT Systems Pvt. Ltd.</h4>
 
-            <p>Sep 2019 — Dec 2021</p>
+            <p>Sep 2019 — Dec 2019</p>
 
           </div>
 
@@ -166,11 +178,22 @@ const Experience = () => {
               <span>CSS3</span>
             </div>
         <p className="company-description">
-          Developed responsive web applications, reusable UI components and
-          business features using HTML, CSS, JavaScript and React while working
-          closely with backend developers.
+          Supported application maintenance, root-cause analysis and production
+          bug fixes for Prism Healthcare and India Post web projects.
         </p>
 
+      </div>
+
+      <div className="company-card education-card" aria-label="Education">
+        <h5 className="client-title">Education</h5>
+        <div className="company-header">
+          <div>
+            <h3>B.Sc. Computer Science</h3>
+            <h4>SDNB Vaishnav College for Women</h4>
+            <p>University of Madras</p>
+          </div>
+          <span className="experience-badge">2019</span>
+        </div>
       </div>
 
     </section>

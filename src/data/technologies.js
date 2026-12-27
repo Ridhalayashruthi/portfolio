@@ -16,6 +16,10 @@ import {
     SiPostman,
     SiWebpack,
     SiVite,
+    SiTypescript,
+    SiNextdotjs,
+    SiCypress,
+    SiTailwindcss,
   } from "react-icons/si";
   
   const technologies = [
@@ -96,7 +100,7 @@ import {
     },
   
     {
-      title: "Development Tools",
+      title: "Development & Testing Tools",
       description:
         "Worked with modern frontend tooling and version control.",
   
@@ -117,6 +121,11 @@ import {
           info: "Bundling",
         },
         {
+          icon: SiCypress,
+          name: "Cypress",
+          info: "End-to-end testing in professional projects",
+        },
+        {
           icon: SiPostman,
           name: "Postman",
           info: "API testing",
@@ -126,6 +135,15 @@ import {
           name: "npm / Yarn",
           info: "Package management",
         },
+      ],
+    },
+    {
+      title: "Independent Projects",
+      description: "Technologies used in my own web applications, separate from enterprise experience.",
+      skills: [
+        { icon: SiTypescript, name: "TypeScript", info: "Typed frontend development" },
+        { icon: SiNextdotjs, name: "Next.js", info: "Web applications and routing" },
+        { icon: SiTailwindcss, name: "Tailwind CSS", info: "Responsive application styling" },
       ],
     },
   ];

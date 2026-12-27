@@ -18,7 +18,7 @@ const Hero = () => {
 
           <div className='hero-left'>
             <div className='hero-badge'>
-              Available for Frontend Opportunities
+              Available for Immediate Joining
             </div>
             <h1>
               Ridhalayasruthi
@@ -27,7 +27,7 @@ const Hero = () => {
             </h1>
             <TypeAnimation
               sequence={[
-                'Senior Frontend Engineer',
+                'Frontend Engineer',
                 2500,
 
                 'React.js • JavaScript • TypeScript',

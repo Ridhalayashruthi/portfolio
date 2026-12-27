@@ -6,16 +6,16 @@ const stats = [
     label: "Years Experience",
   },
   {
-    number: "3",
-    label: "Enterprise Projects",
+    number: "2",
+    label: "Global Clients",
   },
   {
-    number: "20+",
-    label: "Major Features Delivered",
+    number: "2",
+    label: "Personal Projects",
   },
   {
-    number: "100%",
-    label: "Passion for Frontend",
+    number: "2",
+    label: "Recognition Awards",
   },
 ];
 
@@ -45,7 +45,7 @@ const About = () => {
           <p>
             Throughout my career I've worked on large enterprise applications,
             collaborated with cross-functional teams and delivered features
-            used by thousands of users.
+            for customer-service workflows and analytics dashboards.
           </p>
         </div>
 

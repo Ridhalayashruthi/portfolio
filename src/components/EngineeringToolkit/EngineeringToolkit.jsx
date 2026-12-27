@@ -12,7 +12,7 @@ const TechnicalExpertise = () => {
 
         <p>
           Technologies I've used while building enterprise web applications,
-          dashboards, and scalable frontend solutions.
+          dashboards, and independent web applications.
         </p>
       </div>
 

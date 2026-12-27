@@ -3,7 +3,6 @@ const featuredWork = [
       id: 1,
       company: "Samsung Electronics",
       title: "Customer Service & Fulfilment Portal",
-      duration: "2021 – 2024",
   
       description:
         "Developed enterprise customer support and fulfilment applications used by business teams.",
@@ -11,7 +10,6 @@ const featuredWork = [
       technologies: [
         "React",
         "Redux",
-        "Node.js",
         "HTML5",
         "CSS3",
         "REST API"
@@ -19,7 +17,7 @@ const featuredWork = [
   
       contributions: [
         "Developed reusable React components.",
-        "Implement New UI Features/Pages",
+        "Implemented new UI features and pages",
         "Built scalable enterprise UI modules.",
         "Optimized frontend performance.",
         "Collaborated with Agile teams."
@@ -30,7 +28,6 @@ const featuredWork = [
       id: 2,
       company: "PayPal",
       title: "Leadership Dashboard & Customer Experience Dashboard",
-      duration: "2024 – 2026",
   
       description:
         "Designed and developed enterprise dashboards for leadership and customer experience analytics.",
