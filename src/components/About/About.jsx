@@ -2,7 +2,7 @@ import "./About.css";
 
 const stats = [
   {
-    number: "6+",
+    number: "4.5+",
     label: "Years Experience",
   },
   {
@@ -31,7 +31,7 @@ const About = () => {
       <div className="about-grid">
         <div className="about-content">
           <p>
-            I'm a Frontend Engineer with 6+ years of experience developing
+            I'm a Frontend Engineer with 4.5+ years of experience developing
             enterprise-scale web applications using React.js, JavaScript,
             Redux and modern frontend technologies.
           </p>
