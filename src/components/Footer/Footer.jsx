@@ -28,6 +28,7 @@ const Footer = () => {
         <div className='footer-links'>
           <a href='#about'>About</a>
           <a href='#projects'>Featured Work</a>
+          <a href='#personal-projects'>Personal Projects</a>
           <a href='#experience'>Professional Journey</a>
           <a href='#skills'>Technical Expertise</a>
           <a href='#contact'>Contact</a>

@@ -178,3 +178,33 @@ details li {
     padding: 20px;
   }
 }
+
+.recognition-block {
+  margin-top: 32px;
+}
+
+.recognition-card h4 {
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.recognition-card p {
+  color: #6b7280;
+}
+
+.education-card .company-header {
+  margin-bottom: 0;
+}
+
+.company-header > div {
+  min-width: 0;
+}
+
+.company-header {
+  gap: 16px;
+}
+
+.experience-badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}

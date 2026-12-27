@@ -110,3 +110,55 @@
     grid-template-columns: 1fr;
   }
 }
+
+.personal-projects {
+  margin-top: 90px;
+  scroll-margin-top: 100px;
+}
+
+.personal-project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.personal-project-card .work-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid #111827;
+  color: #111827;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-demo, .project-link:hover {
+  background: #111827;
+  color: white;
+}
+
+.project-link:focus-visible {
+  outline: 2px solid #374151;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .personal-project-card .work-content { padding: 22px; }
+  .personal-projects { margin-top: 60px; }
+}

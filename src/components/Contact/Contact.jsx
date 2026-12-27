@@ -87,7 +87,7 @@ const Contact = () => {
           <h4>Chennai, India</h4>
 
           <p>
-            Available for Immediate Joining • Open to Frontend Opportunities
+            Available to join immediately • Chennai, Bengaluru or remote
           </p>
         </div>
       </div>
