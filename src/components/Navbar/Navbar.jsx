@@ -44,6 +44,7 @@ const Navbar = () => {
   const navItems = [
     { label: 'About', id: 'about' },
     { label: 'Featured Work', id: 'projects' },
+    { label: 'Personal Projects', id: 'personal-projects' },
     { label: 'Professional Journey', id: 'experience' },
     { label: 'Technical Expertise', id: 'skills' },
     { label: 'Contact', id: 'contact' },
@@ -55,7 +56,7 @@ const Navbar = () => {
     if (!section) return;
 
     window.scrollTo({
-      top: section.offsetTop - 80,
+      top: section.getBoundingClientRect().top + window.scrollY - 88,
       behavior: 'smooth',
     });
 
@@ -64,32 +65,34 @@ const Navbar = () => {
 
   return (
     <header className={`navbar ${showNavbar ? 'show' : 'hide'}`}>
-      <nav className='navbar'>
+      <nav aria-label='Main navigation'>
         <div className='navbar-container'>
           <div className='logo'>RL</div>
 
-          <ul className={`nav-links ${menuOpen ? 'active' : ''}`}>
+          <ul id='main-navigation-links' className={`nav-links ${menuOpen ? 'active' : ''}`}>
             {navItems.map((item) => (
-              <li
-                key={item.id}
-                onClick={() => {
+              <li key={item.id}>
+                <a href={`#${item.id}`} onClick={(event) => {
+                  event.preventDefault();
                   scrollToSection(item.id);
                   setMenuOpen(false);
-
                   ReactGA.event({
                     category: 'Navigation',
                     action: `${item.label} Click`,
                   });
-                }}
-              >
-                {item.label}
+                }}>
+                  {item.label}
+                </a>
               </li>
             ))}
           </ul>
 
-          <div className='menu-icon' onClick={() => setMenuOpen(!menuOpen)}>
+          <button className='menu-icon' type='button'
+            aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}
+            aria-expanded={menuOpen} aria-controls='main-navigation-links'
+            onClick={() => setMenuOpen(!menuOpen)}>
             {menuOpen ? <FaTimes /> : <FaBars />}
-          </div>
+          </button>
         </div>
       </nav>
     </header>
